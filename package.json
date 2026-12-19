@@ -4,7 +4,9 @@
   "description": "Fault-tolerant reverse proxy with built-in circuit breaking, automatic failover to healthy upstreams, and half-open health probing for self-healing traffic routing.",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "test": "vitest run"
   },
   "repository": {
     "type": "git",
