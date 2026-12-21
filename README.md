@@ -19,9 +19,8 @@ Download diagram SVG
 
 🛠️ Tech Stack
 
-(Update these to match your exact implementation)
-• Language: Go / Rust / Node.js / Python
-• Networking / HTTP: Standard net/http / httputil.ReverseProxy / Tokio / Fastify
+• Language: Node.js / Python
+• Networking / HTTP: Standard net
 • Configuration: YAML / JSON / Environment Variables
 • Containerization: Docker & Docker Compose
 
@@ -31,7 +30,7 @@ Download diagram SVG
 1. Clone the Repository
 
 bash
-git clone https://github.com/your-username/circuit-proxy.git
+git clone https://github.com/TdDebugger/circuit-proxy.git
 cd circuit-proxy
 Use code with caution.
 
