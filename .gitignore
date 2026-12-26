@@ -1,3 +1,11 @@
-node_modules/
-dist/
-.env
+node_modules/\ndist/\n.env
+
+# Common OS, log, and local env files
+.DS_Store
+Thumbs.db
+Desktop.ini
+.env.local
+.env.*.local
+*.log
+*.bak
+*.swp
